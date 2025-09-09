@@ -16,7 +16,7 @@ begin
   Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'MpesaMatch';
-  Application.CreateForm(TDataModuleMain, DataModuleMain);
-  Application.CreateForm(TFormMain, FormMain);
+  DataModuleMain := TDataModuleMain.Create(Application);
+  FormMain := TFormMain.Create(Application);
   Application.Run;
 end.
