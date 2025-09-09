@@ -1,0 +1,3 @@
+source,order_no,phone,amount_due,order_time
+Shopify,1001,0712345678,1200.00,2025-08-30T11:30:00
+CSV,INV-22,0722333444,550.00,2025-08-30T12:00:00

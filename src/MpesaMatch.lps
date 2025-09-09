@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="MpesaMatch.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="uData.pas"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="165"/>
+        <CursorPos Y="199"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="uUtils.pas"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="65"/>
+        <CursorPos Y="99"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="uMainForm.pas"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="211"/>
+        <CursorPos Y="245"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="17">
+      <Position>
+        <Filename Value="MpesaMatch.lpr"/>
+      </Position>
+      <Position>
+        <Filename Value="uData.pas"/>
+        <Caret Line="155" Column="22" TopLine="132"/>
+      </Position>
+      <Position>
+        <Filename Value="uData.pas"/>
+        <Caret Line="154" Column="11" TopLine="132"/>
+      </Position>
+      <Position>
+        <Filename Value="uData.pas"/>
+        <Caret Line="149" Column="14" TopLine="132"/>
+      </Position>
+      <Position>
+        <Filename Value="uData.pas"/>
+        <Caret Line="232" Column="18" TopLine="217"/>
+      </Position>
+      <Position>
+        <Filename Value="uData.pas"/>
+        <Caret Line="73"/>
+      </Position>
+      <Position>
+        <Filename Value="uData.pas"/>
+        <Caret Line="225" Column="25" TopLine="60"/>
+      </Position>
+      <Position>
+        <Filename Value="uData.pas"/>
+        <Caret Line="226" Column="50" TopLine="217"/>
+      </Position>
+      <Position>
+        <Filename Value="uData.pas"/>
+        <Caret Line="199" TopLine="165"/>
+      </Position>
+      <Position>
+        <Filename Value="uUtils.pas"/>
+        <Caret Line="19" Column="70"/>
+      </Position>
+      <Position>
+        <Filename Value="uUtils.pas"/>
+        <Caret Line="99" TopLine="65"/>
+      </Position>
+      <Position>
+        <Filename Value="uMainForm.pas"/>
+        <Caret Line="221" Column="58" TopLine="193"/>
+      </Position>
+      <Position>
+        <Filename Value="uMainForm.pas"/>
+        <Caret Line="229" Column="58" TopLine="107"/>
+      </Position>
+      <Position>
+        <Filename Value="uMainForm.pas"/>
+        <Caret Line="210" TopLine="193"/>
+      </Position>
+      <Position>
+        <Filename Value="uMainForm.pas"/>
+        <Caret Line="209" Column="45" TopLine="192"/>
+      </Position>
+      <Position>
+        <Filename Value="uMainForm.pas"/>
+        <Caret Line="210" TopLine="192"/>
+      </Position>
+      <Position>
+        <Filename Value="uMainForm.pas"/>
+        <Caret Line="209" Column="45" TopLine="192"/>
+      </Position>
+      <Position>
+        <Filename Value="uMainForm.pas"/>
+        <Caret Line="181" Column="56" TopLine="162"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+  <Debugging>
+    <BreakPoints>
+      <Item>
+        <Kind Value="bpkSource"/>
+        <WatchScope Value="wpsLocal"/>
+        <WatchKind Value="wpkWrite"/>
+        <Source Value="..\..\..\MpesaMatch_skeleton\MpesaMatch\src\uUtils.pas"/>
+        <Line Value="62"/>
+      </Item>
+    </BreakPoints>
+  </Debugging>
+</CONFIG>
